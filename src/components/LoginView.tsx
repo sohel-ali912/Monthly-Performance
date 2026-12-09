@@ -120,7 +120,7 @@ export const LoginView: React.FC<LoginViewProps> = ({ onLogin }) => {
               <label className="block text-xs font-semibold uppercase tracking-wider text-slate-500">
                 Choose Team Member (20 Employees)
               </label>
-              <div className="mt-1.5 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-1.5 flex flex-col gap-3 sm:flex-row flex-wrap">
                 <select
                   value={selectedEmployeeId}
                   onChange={(e) => setSelectedEmployeeId(e.target.value)}
